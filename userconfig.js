@@ -62,7 +62,15 @@ const default_config = {
             icon: "brand-twitter-filled",
             icon_color: "#7daea3",
           },
+          {
+            name: "Reddit",
+            url: "https://reddit.com/",
+            icon: "brand-reddit-filled",
+            icon_color: "#7daea3",
+          },
 
+
+          
 
 
         ],
@@ -122,7 +130,7 @@ const default_config = {
         {
           name: "Art",
           links: [ 
-           {
+           {   
               name: "cara",
               url: "https://cara.app/",
               icon: "brand-craft",
@@ -199,11 +207,11 @@ const default_config = {
 
             
    
-            {name: "miruro",  url: "https://www.miruro.online/", icon: "michelin-star",  
+            {name: "miruro",  url: "https://miruro.to/", icon: "michelin-star",  
               icon_color: "#D02451" },
-            {name: "wholepile",  url: "https://piratexplay.cc/category/ongoing/",  icon: "brand-radix-ui",
+            {name: "kisscartoonish",  url: "https://piratexplay.cc/category/ongoing/",  icon: "brand-radix-ui",
               icon_color: "#2daea3", },            
-            {name: "everythingmoe",  url: "https://everythingmoe.com/", icon: "building-carousel",  
+            {name: "indie vault",  url: "https://animbetween.com/", icon: "building-carousel",  
               icon_color: "#D02451" },
 
 
@@ -225,14 +233,21 @@ const default_config = {
             {name: "Movie Night",  url: "https://nmnhost.github.io/Movie/", icon: "movie",  icon_color: "#D52051" },
       {name: "",  url: "https://rentry.org/2q8mgx43", icon: "movie",  icon_color: "#D52051" },
             
-            {name: "hydra ", url: "https://hydrahd.ws/", icon: "ripple", icon_color: "#ea6962", },
+            {name: "hydra ", url: "https://hydrahd.app/", icon: "ripple", icon_color: "#ea6962", },
                   {
-              name: "zetmoon",
-              url: "https://zetmoon.live",
+              name: "flystream",
+              url: "https://flystream.net/",
               icon: "antenna",
               icon_color: "#2jaea3",
             },
-   
+
+                  {
+              name: "zetmoon",
+              url: "https://zetmoon.live/",
+              icon: "antenna",
+              icon_color: "#2jaea3",
+            },
+  
             {
               name: "coreflix",
               url: "https://coreflix.tv/",
